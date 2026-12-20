@@ -1,6 +1,4 @@
-Here's a README draft. Fill in the bracketed parts with your own results before you publish, and delete any section you can't back up.
 
----
 
 # Repo Atlas
 
