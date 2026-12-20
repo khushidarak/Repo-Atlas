@@ -1,0 +1,6 @@
+{
+  "name": "Repo Atlas",
+  "description": "A field guide for understanding any public GitHub repository, with plain-English explanations and verified line-level citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

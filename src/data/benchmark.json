@@ -1,0 +1,140 @@
+[
+  {
+    "fullName": "developit/mitt",
+    "url": "https://github.com/developit/mitt",
+    "language": "TypeScript",
+    "description": "Tiny functional event emitter / pubsub library.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in TypeScript with type definitions included." },
+      { "category": "Entry point", "fact": "Main source implementation lives in src/index.ts." },
+      { "category": "API", "fact": "Exports on, off, and emit methods (plus an all Map of handlers)." },
+      { "category": "Concept", "fact": "Uses the publish-subscribe (event emitter) pattern." },
+      { "category": "Concept", "fact": "Supports wildcard \"*\" listeners that receive every event." },
+      { "category": "Setup", "fact": "Installed via npm install --save mitt." }
+    ]
+  },
+  {
+    "fullName": "lukeed/clsx",
+    "url": "https://github.com/lukeed/clsx",
+    "language": "JavaScript",
+    "description": "Tiny utility for constructing className strings conditionally.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in JavaScript with bundled TypeScript declarations." },
+      { "category": "Entry point", "fact": "Core implementation lives in src/index.js." },
+      { "category": "Concept", "fact": "Builds CSS className strings conditionally from strings, objects, and arrays." },
+      { "category": "API", "fact": "Ignores falsy values like false, null, undefined, and empty strings." },
+      { "category": "Setup", "fact": "Installed with npm install --save clsx." },
+      { "category": "Concept", "fact": "Zero runtime dependencies." }
+    ]
+  },
+  {
+    "fullName": "lukeed/kleur",
+    "url": "https://github.com/lukeed/kleur",
+    "language": "JavaScript",
+    "description": "Fast library for formatting terminal text with ANSI colors.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in JavaScript for Node.js terminals." },
+      { "category": "Concept", "fact": "Uses ANSI escape codes to color and style terminal text." },
+      { "category": "Concept", "fact": "Supports chainable methods such as red().bold()." },
+      { "category": "Setup", "fact": "Installed via npm install --save kleur." },
+      { "category": "Concept", "fact": "Has zero runtime dependencies." },
+      { "category": "API", "fact": "Supports toggling color output via an enabled flag or kleur/colors." }
+    ]
+  },
+  {
+    "fullName": "lukeed/mri",
+    "url": "https://github.com/lukeed/mri",
+    "language": "JavaScript",
+    "description": "Fast, lightweight command-line argument parser.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in JavaScript." },
+      { "category": "Entry point", "fact": "Main implementation is in lib/index.js." },
+      { "category": "Concept", "fact": "Parses CLI arguments (like process.argv.slice(2)) into an object." },
+      { "category": "API", "fact": "Supports alias, boolean, default, and string options." },
+      { "category": "API", "fact": "Places unkeyed positional arguments into an underscore (_) array." },
+      { "category": "Setup", "fact": "Installed via npm install --save mri." }
+    ]
+  },
+  {
+    "fullName": "developit/unfetch",
+    "url": "https://github.com/developit/unfetch",
+    "language": "JavaScript",
+    "description": "Minimal XMLHttpRequest-based fetch polyfill.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in JavaScript." },
+      { "category": "Entry point", "fact": "Core implementation lives in src/index.mjs or src/index.js." },
+      { "category": "Concept", "fact": "Wraps XMLHttpRequest in a Promise to provide a subset of the Fetch API." },
+      { "category": "API", "fact": "Response object includes text(), json(), and blob() helper methods." },
+      { "category": "Setup", "fact": "Installed via npm install --save unfetch." },
+      { "category": "Concept", "fact": "Acts as a tiny polyfill for older browsers without native fetch." }
+    ]
+  },
+  {
+    "fullName": "sindresorhus/is-plain-obj",
+    "url": "https://github.com/sindresorhus/is-plain-obj",
+    "language": "JavaScript",
+    "description": "Check if a value is a plain JavaScript object.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written as an ES module (JavaScript with TypeScript types)." },
+      { "category": "Entry point", "fact": "Main implementation is in index.js." },
+      { "category": "Concept", "fact": "Checks prototype chain using Object.getPrototypeOf to distinguish plain objects from arrays, dates, and class instances." },
+      { "category": "API", "fact": "Exports a default function isPlainObject(value) returning a boolean." },
+      { "category": "Setup", "fact": "Installed via npm install is-plain-obj." }
+    ]
+  },
+  {
+    "fullName": "sindresorhus/p-limit",
+    "url": "https://github.com/sindresorhus/p-limit",
+    "language": "JavaScript",
+    "description": "Run multiple promise-returning functions with limited concurrency.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written as an ES module in JavaScript with index.d.ts types." },
+      { "category": "Entry point", "fact": "Core logic resides in index.js." },
+      { "category": "Concept", "fact": "Uses a queue and active counter to limit concurrent async Promises." },
+      { "category": "API", "fact": "Exposes activeCount, pendingCount, and clearQueue helpers on the limiter function." },
+      { "category": "Setup", "fact": "Installed via npm install p-limit." }
+    ]
+  },
+  {
+    "fullName": "pallets/itsdangerous",
+    "url": "https://github.com/pallets/itsdangerous",
+    "language": "Python",
+    "description": "Safely pass trusted data through untrusted environments in Python.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in Python." },
+      { "category": "Entry point", "fact": "Package code lives under src/itsdangerous/." },
+      { "category": "Concept", "fact": "Uses cryptographic signing (HMAC / SHA) to detect tampering with serialized data." },
+      { "category": "API", "fact": "Provides Serializer, URLSafeSerializer, and timed serializer classes." },
+      { "category": "Setup", "fact": "Installed via pip install itsdangerous." },
+      { "category": "Concept", "fact": "Signed payloads can be read without the secret key; signing ensures integrity, not secrecy." }
+    ]
+  },
+  {
+    "fullName": "bottlepy/bottle",
+    "url": "https://github.com/bottlepy/bottle",
+    "language": "Python",
+    "description": "Fast and simple WSGI micro web-framework for Python.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in Python." },
+      { "category": "Entry point", "fact": "Distributed primarily as a single module file: bottle.py." },
+      { "category": "Concept", "fact": "Implements a WSGI web microframework with routing and templating." },
+      { "category": "API", "fact": "Uses route decorators like @route(...) to map URLs to Python functions." },
+      { "category": "Setup", "fact": "Installed via pip install bottle (or by copying bottle.py)." },
+      { "category": "Concept", "fact": "Has no external dependencies beyond the Python Standard Library." }
+    ]
+  },
+  {
+    "fullName": "kelseyhightower/envconfig",
+    "url": "https://github.com/kelseyhightower/envconfig",
+    "language": "Go",
+    "description": "Go library for managing configuration data from environment variables.",
+    "expectedFacts": [
+      { "category": "Language", "fact": "Written in Go." },
+      { "category": "Entry point", "fact": "Primary implementation is in envconfig.go." },
+      { "category": "Concept", "fact": "Uses Go reflection and struct tags to decode environment variables into struct fields." },
+      { "category": "API", "fact": "Provides Process(prefix, &spec) to populate a configuration struct." },
+      { "category": "API", "fact": "Supports struct tags like envconfig, default, and required." },
+      { "category": "Setup", "fact": "Installed via go get github.com/kelseyhightower/envconfig." }
+    ]
+  }
+]
