@@ -136,10 +136,7 @@
       { "category": "API", "fact": "Supports struct tags like envconfig, default, and required." },
       { "category": "Setup", "fact": "Installed via go get github.com/kelseyhightower/envconfig." }
     ]
-  }
-]
-
-
+  },
 {
   "fullName": "developit/mitt",
   "url": "https://github.com/developit/mitt",
@@ -150,3 +147,4 @@
     { "category": "Setup", "fact": "Requires a PostgreSQL database to run." }
   ]
 }
+]
