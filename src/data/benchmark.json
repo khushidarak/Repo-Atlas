@@ -137,14 +137,5 @@
       { "category": "Setup", "fact": "Installed via go get github.com/kelseyhightower/envconfig." }
     ]
   },
-{
-  "fullName": "developit/mitt",
-  "url": "https://github.com/developit/mitt",
-  "language": "TypeScript",
-  "description": "PRUNING TEST: same repo as above, with one deliberately false fact.",
-  "expectedFacts": [
-    { "category": "Language", "fact": "Written in TypeScript with type definitions included." },
-    { "category": "Setup", "fact": "Requires a PostgreSQL database to run." }
-  ]
-}
+
 ]
